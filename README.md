@@ -81,4 +81,4 @@ The source code is private (internship project). It is available on request.
 ---
 
 **Aya Moumen** · Data Science student, ESTK, Cadi Ayyad University
-[LinkedIn](https://www.linkedin.com/in/aya-moumen-4771372a3) · [ayamoumen493@gmail.com](mailto:ayamoumen493@gmail.com) · [GitHub profile](https://github.com/ayamoumen493-collab)
+[LinkedIn](https://www.linkedin.com/in/aya-moumen-4771372a3) · [ayamoumen493@gmail.com](mailto:ayamoumen493@gmail.com) · [GitHub profile](https://github.com/aya-moumen)
